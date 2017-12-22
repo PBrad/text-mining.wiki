@@ -1,0 +1,1 @@
+geom_col() is an alternative to geom_bar() that uses stat_identity as default. 
